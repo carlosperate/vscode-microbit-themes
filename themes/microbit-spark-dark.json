@@ -47,6 +47,8 @@
     "modernActivityBarItem.activeBackground": "#f08aa829",
     "modernActivityBarItem.hoverForeground": "#f08aa8",
     "modernActivityBarItem.hoverBackground": "#f08aa814",
+    "surface.border": "#2a1d1a",
+    "modernSash.gripForeground": "#e6d8cc66",
     "activityBarBadge.background": "#6ab7e8",
     "activityBarBadge.foreground": "#150a0a",
     "sideBar.background": "#1a0e0c",

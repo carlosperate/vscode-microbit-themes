@@ -107,6 +107,8 @@ const theme: Theme = {
     "modernActivityBarItem.activeBackground": alpha(pink, 0.16),
     "modernActivityBarItem.hoverForeground": pink,
     "modernActivityBarItem.hoverBackground": alpha(pink, 0.08),
+    "surface.border": border,
+    "modernSash.gripForeground": alpha(fg, 0.4),
     "activityBarBadge.background": lightBlue,
     "activityBarBadge.foreground": fgOnAccent,
     "sideBar.background": bgPanel,

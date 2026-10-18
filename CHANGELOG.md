@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.0.2 - Unreleased
+
+- Updates for VS Code's Modern UI, sets outlines around the side bar, editor
+  and panel use.
+
 ## v1.0.1 - 2026/10/02
 
 - Pixel Light: lighter green buttons and badges, still readable with white

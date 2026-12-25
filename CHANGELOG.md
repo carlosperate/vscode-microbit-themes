@@ -4,6 +4,7 @@
 
 - Updates for VS Code's Modern UI, sets outlines around the side bar, editor
   and panel use.
+- Needs VS Code 1.103 or later, the same as the other micro:bit extensions.
 
 ## v1.0.1 - 2026/10/02
 

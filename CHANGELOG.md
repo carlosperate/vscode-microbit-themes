@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.0.2 - Unreleased
+## v1.0.2 - 2026/12/25
 
 - Updates for VS Code's Modern UI, sets outlines around the side bar, editor
   and panel use.
